@@ -1,6 +1,7 @@
 # Super Hardhat Engine
 
 EL2003 Computer Organization and Assembly Language - Semester Project (Super Mario Engine)
+
 A Mario style platformer written in 8086 assembly (NASM), running as a .COM program in DOSBox.
 
 ## Team
@@ -90,7 +91,7 @@ The main loop calls one procedure per frame through a jump table (`state_table`)
 
 ## Testing
 
-All 17 tests of Section 7.7 were run in DOSBox 0.74-3 and passed. Screenshots of each test are in the `screenshots/` folder, named by test number.
+All 17 tests of Section 7.7 were run in DOSBox 0.74-3 and passed. Screenshots of each test are in the main folder of the repository, named by test number (01 to 16).
 
 ## Known limitations
 
