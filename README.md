@@ -88,6 +88,10 @@ The main loop calls one procedure per frame through a jump table (`state_table`)
 - After the flag, Mario hides for 1 second instead of walking into a castle.
 - Invulnerability after a hit lasts 60 frames (2 seconds).
 
+## Testing
+
+All 17 tests of Section 7.7 were run in DOSBox 0.74-3 and passed. Screenshots of each test are in the `screenshots/` folder, named by test number.
+
 ## Known limitations
 
 - Only one level (World 1-1).
