@@ -34,6 +34,26 @@ mario
 ```
 Press Ctrl+F12 a few times (about 20000 cycles or more) before starting, otherwise the game runs slowly.
 
+## Controls
+
+| Key | Action |
+|---|---|
+| Left / Right arrows | Walk |
+| Left Shift (hold) | Run |
+| Space | Jump (hold for a higher jump) |
+| P | Pause / resume |
+| Esc | Back to title (on the title screen: exit to DOS) |
+| Up / Down, Enter | Choose and select on the title menu |
+
+## Debug keys
+
+Only for the viva tests 11 and 13:
+
+| Key | Effect |
+|---|---|
+| T | Time left becomes 5 seconds |
+| C | Coins become 99 (the next coin gives 1 life) |
+
 ## Memory choices
 
 - The program first shrinks its own memory block to 64 KB with DOS function 4Ah (BX = 1000h paragraphs).
