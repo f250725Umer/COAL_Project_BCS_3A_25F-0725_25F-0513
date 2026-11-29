@@ -67,6 +67,19 @@ Only for the viva tests 11 and 13:
 - **Timer (int 08h):** the PIT is set to 30 ticks per second (divisor 39773). The old DOS handler is still called about 18.2 times per second so the DOS clock stays correct.
 - Both old vectors are saved (int 21h, 35h) and restored (int 21h, 25h) on exit, and the PIT is set back to normal.
 
+## Game states
+
+The main loop calls one procedure per frame through a jump table (`state_table`), chosen by `game_state`:
+
+0. **Title**: game name, START GAME / EXIT menu, team names.
+1. **Playing**: input, physics, enemies, collisions, items, camera, clock, then drawing.
+2. **Paused**: the world is drawn but nothing moves; P resumes, Esc goes to the title.
+3. **Dying**: Mario hops up (no hop in a pit) and falls for about 1.5 seconds, then one life is lost.
+4. **Life lost**: black screen with WORLD 1-1 and the lives left for 2 seconds, then the level restarts.
+5. **Win sequence**: flag points by height, Mario slides down the pole, then hides for 1 second.
+6. **Level complete**: time left x 50 bonus and final score; Enter returns to the title.
+7. **Game over**: final score; Enter returns to the title.
+
 ## Deviations from the manual
 
 - Pages A.2, A.3 and A.5 of Appendix A were missing from our copy, so the physics numbers were chosen by us (listed at the top of `mario.asm`).
